@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: fab_raw
+    database: FAB_INIT_SET
+    schema: PUBLIC
+    tables:
+      - name: FAB_ENRICHMENT
+        description: "Raw transaction data from FAB bank"
